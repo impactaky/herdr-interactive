@@ -12,7 +12,7 @@ Herdr のどの pane（Claude Code / Codex / shell / ログ表示 / TUI）でも
 
 - Python 3 の標準ライブラリだけで動きます。
 - Linux、Herdr 0.9.5 以降で動きます。
-- [ユースケース](docs/usecases/README.md) · [判断の記録 (ADR)](docs/adr/001-ask.md)
+- [ユースケース](docs/usecases/README.md)
 
 ## 導入
 

@@ -12,7 +12,7 @@ Here two error lines printed by Codex are selected and that same Codex is asked 
 
 - Pure Python 3 standard library.
 - Linux, Herdr 0.9.5 or later.
-- [Use cases](docs/usecases/README.en.md) · [Decision records (ADR)](docs/adr/001-ask.en.md)
+- [Use cases](docs/usecases/README.en.md)
 
 ## Install
 
